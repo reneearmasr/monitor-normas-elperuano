@@ -1,6 +1,46 @@
 {
  "normas": [
   {
+   "id": "2579693-1",
+   "fecha": "2026-12-01",
+   "entidad": "COMISIÓN DE PROMOCIÓN DEL PERÚ PARA LA EXPORTACIÓN Y EL TURISMO",
+   "titulo": "RESOLUCIÓN  N° 000190-2026-PROMPERU/PE",
+   "sumilla": "Autorizan transferencia financiera a favor del Ministerio de Vivienda Construcción y Saneamiento",
+   "categorias": [
+    "Normatividad presupuestal"
+   ],
+   "extraordinaria": false,
+   "digital": false,
+   "dispone": "Artículo 1.- Autorizar la transferencia financiera a favor del Pliego 037: Ministerio de Vivienda, Construcción y Saneamiento para financiar los gastos de operación y mantenimiento del uso de las instalaciones del Centro de Convenciones de Lima - LCC, por el importe de S/ 31 975.08 (Treinta y Un Mil Novecientos Setenta y Cinco con 08/100 Soles), para los fines expuestos en la parte considerativa de la presente Resolución. Artículo 2.- El egreso que demande el cumplimiento de la presente Resolución se afectará al presupuesto de la Unidad Ejecutora 0011: Comisión de Promoción del Perú para la Exportación y el Turismo – PROMPERU del Pliego 008: Comisión de Promoción del Perú para la…",
+   "montos": [
+    "S/ 31 975.08"
+   ],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2579693-1",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2579693-1",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/NL/2579693-1/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261201.docx"
+  },
+  {
+   "id": "2579608-1",
+   "fecha": "2026-11-30",
+   "entidad": "MUJER Y POBLACIONES VULNERABLES",
+   "titulo": "RESOLUCIÓN MINISTERIAL N° 000585-2026-MIMP",
+   "sumilla": "Aprueban los Criterios de Priorización de Inversiones del Sector Mujer y Poblaciones Vulnerables para su aplicación en la fase de Programación Multianual de Inversiones",
+   "categorias": [
+    "Inversiones"
+   ],
+   "extraordinaria": true,
+   "digital": false,
+   "dispone": "Artículo 1.- Aprobar los “Criterios de Priorización de Inversiones del Sector Mujer y Poblaciones Vulnerables”, para su aplicación en la fase de Programación Multianual de Inversiones, que como Anexo forma parte de la presente Resolución Ministerial. Artículo 2.- Dejar sin efecto la Resolución Ministerial N° 355-2024-MIMP. Artículo 3.- Remitir copia de la presente Resolución a la Oficina General de Planeamiento, Presupuesto y Modernización, al Programa Integral Nacional para el Bienestar Familiar (INABIF), al Programa Nacional para la Prevención y Erradicación de la Violencia contra las Mujeres e Integrantes del Grupo Familiar (WARMI ÑAN), al Programa Nacional de Servicios Especializados…",
+   "montos": [],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/EX/2579608-1",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2579608-1",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/EX/2579608-1/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261201.docx"
+  },
+  {
    "id": "2579045-1",
    "fecha": "2026-11-29",
    "entidad": "ORGANISMO SUPERVISOR DE INVERSIÓN PRIVADA EN TELECOMUNICACIONES",
@@ -6948,17 +6988,18 @@
   "2026-11-27": 60,
   "2026-11-28": 95,
   "2026-11-29": 40,
-  "2026-11-30": 20
+  "2026-11-30": 20,
+  "2026-12-01": 54
  },
- "actualizado": "2026-11-30T08:10:03-05:00",
+ "actualizado": "2026-12-01T08:10:19-05:00",
  "categorias": [
   "ATU y transporte urbano",
   "Normatividad presupuestal",
   "Inversiones"
  ],
  "ultimo_resumen": {
-  "fecha": "2026-11-30",
-  "archivo": "resumenes/Normas_ElPeruano_20261130.docx",
-  "normas_de_interes": 0
+  "fecha": "2026-12-01",
+  "archivo": "resumenes/Normas_ElPeruano_20261201.docx",
+  "normas_de_interes": 2
  }
 }
