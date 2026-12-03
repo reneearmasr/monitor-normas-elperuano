@@ -1,6 +1,27 @@
 {
  "normas": [
   {
+   "id": "2580558-1",
+   "fecha": "2026-12-03",
+   "entidad": "PRODUCE",
+   "titulo": "RESOLUCIÓN MINISTERIAL  N° 00424-2026-PRODUCE",
+   "sumilla": "Autorizan Transferencia Financiera a favor del Fondo de Desarrollo de la Microempresa (FONDEMI)",
+   "categorias": [
+    "Normatividad presupuestal"
+   ],
+   "extraordinaria": false,
+   "digital": false,
+   "dispone": "Artículo 1.- Transferencia Financiera a favor del Fondo de Desarrollo de la Microempresa (FONDEMI) Autorizar una transferencia financiera con cargo al Presupuesto Institucional del Pliego 038: Ministerio de la Producción, Unidad Ejecutora 001: Ministerio de la Producción, para el Año Fiscal 2026, hasta por la suma de S/ 61 509 883,00 (SESENTA Y UN MILLONES QUINIENTOS NUEVE MIL OCHOCIENTOS OCHENTA Y TRES Y 00/100 SOLES), en la fuente de financiamiento 1: Recursos Ordinarios, a favor del Fondo de Desarrollo de la Microempresa (FONDEMI), administrado por la Corporación Financiera de Desarrollo S.A. (COFIDE) en su calidad de fiduciario, para financiar el mecanismo de cobertura parcial del…",
+   "montos": [
+    "S/ 61 509 883,00"
+   ],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2580558-1",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2580558-1",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/NL/2580558-1/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261203.docx"
+  },
+  {
    "id": "2580064-1",
    "fecha": "2026-12-02",
    "entidad": "ORGANISMO SUPERVISOR DE INVERSIÓN PRIVADA EN TELECOMUNICACIONES",
@@ -7088,17 +7109,18 @@
   "2026-11-29": 40,
   "2026-11-30": 20,
   "2026-12-01": 54,
-  "2026-12-02": 60
+  "2026-12-02": 60,
+  "2026-12-03": 69
  },
- "actualizado": "2026-12-02T03:22:10-05:00",
+ "actualizado": "2026-12-03T08:01:40-05:00",
  "categorias": [
   "ATU y transporte urbano",
   "Normatividad presupuestal",
   "Inversiones"
  ],
  "ultimo_resumen": {
-  "fecha": "2026-12-02",
-  "archivo": "resumenes/Normas_ElPeruano_20261202.docx",
-  "normas_de_interes": 5
+  "fecha": "2026-12-03",
+  "archivo": "resumenes/Normas_ElPeruano_20261203.docx",
+  "normas_de_interes": 1
  }
 }
