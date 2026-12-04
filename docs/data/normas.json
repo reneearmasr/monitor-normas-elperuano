@@ -1,6 +1,72 @@
 {
  "normas": [
   {
+   "id": "2581306-1",
+   "fecha": "2026-12-04",
+   "entidad": "PRESIDENCIA DEL CONSEJO DE MINISTROS",
+   "titulo": "RESOLUCIÓN MINISTERIAL  N° 388-2026-PCM",
+   "sumilla": "Autorizan transferencia financiera de recursos a favor del Programa de las Naciones Unidas para el Desarrollo (PNUD)",
+   "categorias": [
+    "Normatividad presupuestal"
+   ],
+   "extraordinaria": false,
+   "digital": false,
+   "dispone": "Artículo 1.- Autorizar la transferencia financiera de recursos a favor del Programa de las Naciones Unidas para el Desarrollo (PNUD) para la ejecución del Proyecto PNUD 00087555 - ID 00094512 “Acercando el Estado al Ciudadano”, por el importe de S/ 6 079 309,00 (SEIS MILLONES SETENTA Y NUEVE MIL TRESCIENTOS NUEVE Y 00/100 SOLES), en el marco de la Revisión Sustantiva Documento de Proyecto y el Plan Anual de Trabajo 2026 del citado Proyecto, suscrito por el Representante Residente del PNUD y el Presidente del Consejo de Ministros. Artículo 2.- El egreso que demande el cumplimiento de la presente Resolución Ministerial se afecta a la Unidad Ejecutora 003: Secretaría General - PCM del Pliego…",
+   "montos": [
+    "S/ 6 079 309,00"
+   ],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2581306-1",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2581306-1",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/NL/2581306-1/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261204.docx"
+  },
+  {
+   "id": "2581424-1",
+   "fecha": "2026-12-04",
+   "entidad": "INTERIOR",
+   "titulo": "RESOLUCIÓN MINISTERIAL  N° 1794-2026-IN",
+   "sumilla": "Autorizan transferencia financiera a favor del Gobierno de los Estados Unidos de América en el marco del Acuerdo suscrito entre el Gobierno de los Estados Unidos de América y el Gobierno de la República del Perú para la donación de nueve (9) Helicópteros UH-60 (Black Hawk) y Equipo de Apoyo",
+   "categorias": [
+    "Normatividad presupuestal"
+   ],
+   "extraordinaria": false,
+   "digital": false,
+   "dispone": "Artículo 1.- Autorización de transferencia financiera Autorizar la transferencia financiera, con cargo al Presupuesto Institucional del Año Fiscal 2026 del Pliego 007: M. del Interior, a favor del Gobierno de los Estados Unidos de América, hasta por la suma de S/ 86 328,00 (OCHENTA Y SEIS MIL TRESCIENTOS VEINTIOCHO Y 00/100 SOLES), en el marco del Acuerdo suscrito entre el Gobierno de los Estados Unidos de América y el Gobierno de la República del Perú, para la donación de nueve (9) Helicópteros UH-60 (Black Hawk) y Equipo de Apoyo, destinados a completar el pago del compromiso correspondiente al segundo año del programa de sostenimiento operativo de dichas aeronaves. Artículo 2.-…",
+   "montos": [
+    "S/ 13 397 947 493,00",
+    "S/ 16 000 000,00",
+    "S/ 8 000 000,00",
+    "S/ 5 700 001,00"
+   ],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2581424-1",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2581424-1",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/NL/2581424-1/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261204.docx"
+  },
+  {
+   "id": "2581576-1",
+   "fecha": "2026-12-04",
+   "entidad": "ECONOMÍA Y FINANZAS",
+   "titulo": "DECRETO SUPREMO  N° 275-2026-EF",
+   "sumilla": "Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Reserva de Contingencia",
+   "categorias": [
+    "Normatividad presupuestal"
+   ],
+   "extraordinaria": false,
+   "digital": false,
+   "dispone": "Artículo 1.- Transferencia de Partidas a favor de la Reserva de Contingencia 1.1 Se autoriza una Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026, hasta por la suma de S/ 124 230 491,00 (CIENTO VEINTICUATRO MILLONES DOSCIENTOS TREINTA MIL CUATROCIENTOS NOVENTA Y UNO Y 00/100 SOLES), por la fuente de financiamiento Recursos Ordinarios, a favor de la Reserva de Contingencia del Ministerio de Economía y Finanzas, con cargo a los recursos del presupuesto institucional de diversos pliegos del Gobierno Nacional y del Gobierno Regional de Cajamarca, en el marco de la Décima Cuarta Disposición Complementaria Final de la Ley Nº 32513, Ley de Presupuesto del…",
+   "montos": [
+    "S/ 124 230 491,00"
+   ],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2581576-1",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2581576-1",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/NL/2581576-1/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261204.docx"
+  },
+  {
    "id": "2580558-1",
    "fecha": "2026-12-03",
    "entidad": "PRODUCE",
@@ -20,6 +86,25 @@
    "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2580558-1",
    "url_pdf": "https://busquedas.elperuano.pe/dispositivo/NL/2580558-1/pdf",
    "resumen": "resumenes/Normas_ElPeruano_20261203.docx"
+  },
+  {
+   "id": "2581210-1",
+   "fecha": "2026-12-03",
+   "entidad": "ORGANISMO ESPECIALIZADO PARA LAS CONTRATACIONES PÚBLICAS EFICIENTES",
+   "titulo": "RESOLUCIÓN N° D000321-2026-OECE-PRE",
+   "sumilla": "Formalizan aprobación de la Directiva N° 010-2025-OECE-CD Directiva de Bases estándar para los procedimientos especiales de selección a convocar en el marco de la Ley N° 31589 para la reactivación de obras públicas paralizadas versión 2",
+   "categorias": [
+    "Inversiones"
+   ],
+   "extraordinaria": true,
+   "digital": false,
+   "dispone": "Artículo 1.- . Formalizar la aprobación de la Directiva Nº 010-2025-OECE-CD “Directiva de Bases estándar para los procedimientos especiales de selección a convocar en el marco de la Ley Nº 31589 para la reactivación de obras públicas paralizadas”, versión 2, que como Anexo forma parte integrante de la presente Resolución. Artículo 2.- Disponer la publicación de la presente Resolución y la Directiva, cuya aprobación se formaliza en el artículo 1, en la sede digital del Organismo Especializado para las Contrataciones Públicas Eficientes (OECE) (www.gob.pe/oece) y en el Portal de Transparencia Estándar del Estado (www.transparencia.gob.pe), en la misma fecha de su publicación en el diario…",
+   "montos": [],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/EX/2581210-1",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2581210-1",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/EX/2581210-1/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261204.docx"
   },
   {
    "id": "2580064-1",
@@ -7110,17 +7195,18 @@
   "2026-11-30": 20,
   "2026-12-01": 54,
   "2026-12-02": 60,
-  "2026-12-03": 69
+  "2026-12-03": 69,
+  "2026-12-04": 82
  },
- "actualizado": "2026-12-03T08:01:40-05:00",
+ "actualizado": "2026-12-04T08:10:26-05:00",
  "categorias": [
   "ATU y transporte urbano",
   "Normatividad presupuestal",
   "Inversiones"
  ],
  "ultimo_resumen": {
-  "fecha": "2026-12-03",
-  "archivo": "resumenes/Normas_ElPeruano_20261203.docx",
-  "normas_de_interes": 1
+  "fecha": "2026-12-04",
+  "archivo": "resumenes/Normas_ElPeruano_20261204.docx",
+  "normas_de_interes": 4
  }
 }
