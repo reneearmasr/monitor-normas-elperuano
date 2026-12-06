@@ -1,6 +1,46 @@
 {
  "normas": [
   {
+   "id": "2581088-1",
+   "fecha": "2026-12-06",
+   "entidad": "ORGANISMO SUPERVISOR DE INVERSIÓN PRIVADA EN TELECOMUNICACIONES",
+   "titulo": "RESOLUCIÓN  N° 000317-2026-GG/OSIPTEL",
+   "sumilla": "Aprueban modificación del Instructivo del Sistema Interoperable",
+   "categorias": [
+    "Inversiones"
+   ],
+   "extraordinaria": false,
+   "digital": false,
+   "dispone": "Artículo 1.- Aprobar la modificación del Instructivo del Sistema Interoperable. Artículo 2.- Encargar a la Oficina de Comunicaciones y Relaciones Institucionales disponer las acciones necesarias para la publicación de la presente Resolución en el diario oficial El Peruano, así como, disponer que la presente Resolución, el Informe Nº 65-2026-STSR/OSIPTEL, y el Instructivo a que se refiere el artículo precedente, sean publicados en la sede digital del OSIPTEL (http:/www.gob.pe/osiptel). Regístrese y publíquese. SERGIO ENRIQUE CIFUENTES CASTAÑEDA Gerente General Gerencia General 2581088-1",
+   "montos": [],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2581088-1",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2581088-1",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/NL/2581088-1/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261206.docx"
+  },
+  {
+   "id": "2561822-1",
+   "fecha": "2026-12-06",
+   "entidad": "MUNICIPALIDAD PROVINCIAL DE ILO",
+   "titulo": "ORDENANZA  N° 850-2026-MPI",
+   "sumilla": "Aprueban Reglamento de Subasta Pública de los vehículos abandonados en el Depósito Municipal Vehicular de la Municipalidad Provincial de Ilo",
+   "categorias": [
+    "ATU y transporte urbano"
+   ],
+   "extraordinaria": false,
+   "digital": false,
+   "dispone": "Artículo Primero.- APROBAR EL REGLAMENTO DE SUBASTA PÚBLICA DE LOS VEHÍCULOS ABANDONADOS EN EL DEPÓSITO MUNICIPAL VEHICULAR DE LA MUNICIPALIDAD PROVINCIAL DE ILO. Artículo Segundo.- FACULTAR al señor Alcalde para que mediante Decreto de Alcaldía, dicte las disposiciones reglamentarias y complementarias necesarias para la adecuada aplicación de la presente ordenanza. Artículo Tercero.- DEROGAR en todos sus extremos, toda disposición que contravenga a la presente ordenanza, una vez que entre en vigor. Artículo Cuatro.- DISPONER que la presente ordenanza y su reglamento entrara en vigor a partir del día siguiente de su publicación en la página web de la Municipalidad Provincial de Ilo y el…",
+   "montos": [],
+   "menciones_atu": [
+    "…ósitos municipales, en los depósitos regionales, en los depósitos de la Policía Nacional del Perú, en los depósitos de la Superintendencia de Transporte Terrestre de Personas, Carga y Mercancías o en los depósitos de la Autoridad de Transporte Urbano para Lima y Callao, en el marco de un procedimiento administrativo sancionador en materia de tránsito y transporte, tiene un plazo máximo de treinta (30) días hábiles, contados a partir de la fecha en que la resolución de sanción quede fi…"
+   ],
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2561822-1",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2561822-1",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/NL/2561822-1/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261206.docx"
+  },
+  {
    "id": "2581963-1",
    "fecha": "2026-12-05",
    "entidad": "SUPERINTENDENCIA NACIONAL DE LOS REGISTROS PÚBLICOS",
@@ -7339,17 +7379,18 @@
   "2026-12-02": 60,
   "2026-12-03": 69,
   "2026-12-04": 82,
-  "2026-12-05": 87
+  "2026-12-05": 87,
+  "2026-12-06": 35
  },
- "actualizado": "2026-12-05T08:09:21-05:00",
+ "actualizado": "2026-12-06T08:09:21-05:00",
  "categorias": [
   "ATU y transporte urbano",
   "Normatividad presupuestal",
   "Inversiones"
  ],
  "ultimo_resumen": {
-  "fecha": "2026-12-05",
-  "archivo": "resumenes/Normas_ElPeruano_20261205.docx",
-  "normas_de_interes": 7
+  "fecha": "2026-12-06",
+  "archivo": "resumenes/Normas_ElPeruano_20261206.docx",
+  "normas_de_interes": 2
  }
 }
