@@ -1,6 +1,156 @@
 {
  "normas": [
   {
+   "id": "2582368-1",
+   "fecha": "2026-12-08",
+   "entidad": "TRABAJO Y PROMOCIÓN DEL EMPLEO",
+   "titulo": "RESOLUCIÓN MINISTERIAL  N° 386-2026-TR",
+   "sumilla": "Aprueban la modificación de la Cartera de Inversiones del Programa Multianual de Inversiones del periodo 2026-2028 del Sector Trabajo y Promoción del Empleo",
+   "categorias": [
+    "Inversiones"
+   ],
+   "extraordinaria": false,
+   "digital": false,
+   "dispone": "Artículo 1.- Modificación de la Cartera de Inversiones del PMI del Sector Trabajo y Promoción del Empleo 1.1 Se aprueba la incorporación de tres (3) inversiones no programadas en la Cartera de Inversiones del “Programa Multianual de Inversiones del periodo 2026-2028 del Sector Trabajo y Promoción del Empleo”, aprobado por Resolución Ministerial Nº 030-2025-TR, conforme al Anexo 1 que forma parte integrante de la presente Resolución Ministerial. 1.2 Se aprueba la modificación de inversiones programadas de tipo migración correspondiente a sesenta y ocho (68) proyectos de inversión, mediante su traslado desde las carteras de inversiones de los PMI de los gobiernos locales hacia la Cartera de…",
+   "montos": [
+    "S/ 8 228 414 502,00",
+    "S/ 200 929 541,00",
+    "S/ 71 092 851,00"
+   ],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2582368-1",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2582368-1",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/NL/2582368-1/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261208.docx"
+  },
+  {
+   "id": "2582375-2",
+   "fecha": "2026-12-08",
+   "entidad": "ECONOMÍA Y FINANZAS",
+   "titulo": "DECRETO SUPREMO  N° 285-2026-EF",
+   "sumilla": "Decreto Supremo que aprueba la Operación de Endeudamiento Externo con el Banco Interamericano de Desarrollo en el marco de la Ley N° 32515 Ley de Endeudamiento del Sector Público para el Año Fiscal 2026",
+   "categorias": [
+    "Normatividad presupuestal"
+   ],
+   "extraordinaria": false,
+   "digital": false,
+   "dispone": "Artículo 1.- Aprobación y condiciones de la operación de endeudamiento externo 1.1. Se aprueba la operación de endeudamiento externo, a ser acordada entre la República del Perú y el Banco Interamericano de Desarrollo hasta por la suma de US$ 100 000 000,00 (CIEN MILLONES Y 00/100 DÓLARES AMERICANOS), destinada a financiar parcialmente el “Programa de Innovación, Modernización Tecnológica y Emprendimiento II”. 1.2. El plazo de cancelación de la citada operación de endeudamiento externo es de dieciséis coma seis (16,6) años, contados a partir de la fecha de suscripción del Contrato de Préstamo, mediante cuotas semestrales, consecutivas y, en lo posible, iguales, el mismo que incluye un…",
+   "montos": [],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2582375-2",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2582375-2",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/NL/2582375-2/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261208.docx"
+  },
+  {
+   "id": "2582375-3",
+   "fecha": "2026-12-08",
+   "entidad": "ECONOMÍA Y FINANZAS",
+   "titulo": "DECRETO SUPREMO  N° 286-2026-EF",
+   "sumilla": "Decreto Supremo que aprueba la Operación de Endeudamiento Interno mediante la emisión de Bonos Soberanos en el marco de la Ley N° 32515 Ley de Endeudamiento del Sector Público para el Año Fiscal 2026",
+   "categorias": [
+    "Normatividad presupuestal"
+   ],
+   "extraordinaria": false,
+   "digital": false,
+   "dispone": "Artículo 1.- Aprobación y condiciones de la operación de endeudamiento interno 1.1 Se aprueba la operación de endeudamiento interno, hasta por la suma de S/ 160 759 386,00 (CIENTO SESENTA MILLONES SETECIENTOS CINCUENTA Y NUEVE MIL TRESCIENTOS OCHENTA Y SEIS Y 00/100 SOLES), destinada a financiar parcialmente la Primera Etapa del Proyecto de Inversión “Mejoramiento del Servicio de Promoción de la Ciencia, Tecnología e Innovación Tecnológica en Investigación Pesquera Oceanográfica del IMARPE de Centro Poblado Callao, Distrito del Callao de la Provincia Constitucional del Callao del Departamento de Callao”, con CUI N° 2660685, cuya ejecución está a cargo del Instituto del Mar del Perú –…",
+   "montos": [
+    "S/ 38 435 000 000,00",
+    "S/ 1 639 000 000,00",
+    "S/ 23 515 000 000,00",
+    "S/ 160 759 386,00"
+   ],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2582375-3",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2582375-3",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/NL/2582375-3/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261208.docx"
+  },
+  {
+   "id": "2582380-1",
+   "fecha": "2026-12-08",
+   "entidad": "ECONOMÍA Y FINANZAS",
+   "titulo": "DECRETO SUPREMO  N° 287-2026-EF",
+   "sumilla": "Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos Pliegos del Gobierno Nacional y de los Gobiernos Regionales",
+   "categorias": [
+    "Normatividad presupuestal"
+   ],
+   "extraordinaria": false,
+   "digital": false,
+   "dispone": "Artículo 1.- Objeto 1.1 Se autoriza una Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026, hasta por la suma de S/ 1 504 953,00 (UN MILLÓN QUINIENTOS CUATRO MIL NOVECIENTOS CINCUENTA Y TRES Y 00/100 SOLES), a favor del Instituto Nacional de Salud, del Instituto Nacional de Enfermedades Neoplásicas, del Ministerio de Defensa, del Ministerio del Interior, del Ministerio Público, del Ministerio de Educación y de los gobiernos regionales, para financiar el costo diferencial del ascenso de los profesionales de la salud y de los técnicos y auxiliares asistenciales de la salud, correspondiente al mes de diciembre del Año Fiscal 2026, en el marco de lo dispuesto…",
+   "montos": [
+    "S/ 1 504 953,00"
+   ],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2582380-1",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2582380-1",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/NL/2582380-1/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261208.docx"
+  },
+  {
+   "id": "2582380-2",
+   "fecha": "2026-12-08",
+   "entidad": "ECONOMÍA Y FINANZAS",
+   "titulo": "DECRETO SUPREMO  N° 288-2026-EF",
+   "sumilla": "Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor del Ministerio de Defensa",
+   "categorias": [
+    "Normatividad presupuestal"
+   ],
+   "extraordinaria": false,
+   "digital": false,
+   "dispone": "Artículo 1.- Transferencia de Partidas a favor del Ministerio de Defensa 1.1. Se autoriza una Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026, hasta por la suma de S/ 114 352 071,00 (CIENTO CATORCE MILLONES TRESCIENTOS CINCUENTA Y DOS MIL SETENTA Y UNO Y 00/100 SOLES), por la fuente de financiamiento Recursos Ordinarios, a favor del Ministerio de Defensa, para financiar los gastos asociados a la lucha contra la delincuencia y el crimen organizado, a través del fortalecimiento de las capacidades operativas de dos (02) Batallones de Policía Militar, tres (03) Compañías de Policía Militar y una (01) Compañía Especial Contraterrorista del Ejército del…",
+   "montos": [
+    "S/ 114 352 071,00"
+   ],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2582380-2",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2582380-2",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/NL/2582380-2/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261208.docx"
+  },
+  {
+   "id": "2582376-4",
+   "fecha": "2026-12-08",
+   "entidad": "ECONOMÍA Y FINANZAS",
+   "titulo": "DECRETO SUPREMO  N° 283-2026-EF",
+   "sumilla": "Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversas universidades públicas",
+   "categorias": [
+    "Normatividad presupuestal"
+   ],
+   "extraordinaria": false,
+   "digital": false,
+   "dispone": "Artículo 1.- Objeto 1.1 Se autoriza una Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026, hasta por la suma de S/ 9 569 725,00 (NUEVE MILLONES QUINIENTOS SESENTA Y NUEVE MIL SETECIENTOS VEINTICINCO Y 00/100 SOLES), por la fuente de financiamiento Recursos Ordinarios, a favor de la Universidad Nacional de Trujillo, la Universidad Nacional de Jaén, la Universidad Nacional Federico Villarreal, la Universidad Nacional de Tumbes, la Universidad Nacional San Luis Gonzaga de Ica, la Universidad Nacional de Piura y la Universidad Nacional Pedro Ruiz Gallo, para financiar los gastos de operatividad y funcionamiento institucional, que implica la ejecución de…",
+   "montos": [
+    "S/ 9 569 725,00"
+   ],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2582376-4",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2582376-4",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/NL/2582376-4/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261208.docx"
+  },
+  {
+   "id": "2582376-5",
+   "fecha": "2026-12-08",
+   "entidad": "ECONOMÍA Y FINANZAS",
+   "titulo": "DECRETO SUPREMO  N° 284-2026-EF",
+   "sumilla": "Decreto Supremo que aprueba el Presupuesto Consolidado de Ingresos y Egresos para el Año Fiscal 2027 de las empresas y organismos públicos de los gobiernos regionales y gobiernos locales",
+   "categorias": [
+    "Normatividad presupuestal"
+   ],
+   "extraordinaria": false,
+   "digital": false,
+   "dispone": "Artículo 1.- Aprobación del Presupuesto Consolidado de Ingresos y Egresos Se aprueba el Presupuesto Consolidado de Ingresos y Egresos para el Año Fiscal 2027 de las empresas y organismos públicos de los gobiernos regionales y gobiernos locales, ascendente al monto de S/ 3 696 520 789,00 (TRES MIL SEISCIENTOS NOVENTA Y SEIS MILLONES QUINIENTOS VEINTE MIL SETECIENTOS OCHENTA Y NUEVE Y 00/100 SOLES), conforme al detalle siguiente: En soles INGRESOS Fuente de Financiamiento Recursos Directamente Recaudados 3 204 647 879,00 Donaciones y Transferencias 189 681 156,00 Recursos Determinados 302 191 754,00 ============== TOTAL INGRESOS 3 696 520 789,00 ============== En soles EGRESOS Gasto Corriente…",
+   "montos": [
+    "S/ 3 696 520 789,00"
+   ],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2582376-5",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2582376-5",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/NL/2582376-5/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261208.docx"
+  },
+  {
    "id": "2581088-1",
    "fecha": "2026-12-06",
    "entidad": "ORGANISMO SUPERVISOR DE INVERSIÓN PRIVADA EN TELECOMUNICACIONES",
@@ -7381,17 +7531,18 @@
   "2026-12-04": 82,
   "2026-12-05": 87,
   "2026-12-06": 35,
-  "2026-12-07": 14
+  "2026-12-07": 14,
+  "2026-12-08": 58
  },
- "actualizado": "2026-12-07T08:10:53-05:00",
+ "actualizado": "2026-12-08T08:08:57-05:00",
  "categorias": [
   "ATU y transporte urbano",
   "Normatividad presupuestal",
   "Inversiones"
  ],
  "ultimo_resumen": {
-  "fecha": "2026-12-07",
-  "archivo": "resumenes/Normas_ElPeruano_20261207.docx",
-  "normas_de_interes": 0
+  "fecha": "2026-12-08",
+  "archivo": "resumenes/Normas_ElPeruano_20261208.docx",
+  "normas_de_interes": 7
  }
 }
