@@ -7654,17 +7654,18 @@
   "2026-12-06": 35,
   "2026-12-07": 14,
   "2026-12-08": 58,
-  "2026-12-09": 23
+  "2026-12-09": 23,
+  "2026-12-10": 7
  },
- "actualizado": "2026-12-09T08:09:02-05:00",
+ "actualizado": "2026-12-10T08:09:02-05:00",
  "categorias": [
   "ATU y transporte urbano",
   "Normatividad presupuestal",
   "Inversiones"
  ],
  "ultimo_resumen": {
-  "fecha": "2026-12-09",
-  "archivo": "resumenes/Normas_ElPeruano_20261209.docx",
-  "normas_de_interes": 6
+  "fecha": "2026-12-10",
+  "archivo": "resumenes/Normas_ElPeruano_20261210.docx",
+  "normas_de_interes": 0
  }
 }
