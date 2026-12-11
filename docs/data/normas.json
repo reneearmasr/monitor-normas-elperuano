@@ -1,6 +1,28 @@
 {
  "normas": [
   {
+   "id": "2582483-1",
+   "fecha": "2026-12-10",
+   "entidad": "DESARROLLO E INCLUSIÓN SOCIAL",
+   "titulo": "RESOLUCIÓN MINISTERIAL N° D000305-2026-MIDIS",
+   "sumilla": "Autorizan Transferencia Financiera a favor del Ministerio de Defensa para financiar gastos asociados al apoyo brindado por el Ejército del Perú en el traslado de alimentos",
+   "categorias": [
+    "Normatividad presupuestal"
+   ],
+   "extraordinaria": true,
+   "digital": false,
+   "dispone": "Artículo 1.- Autorización de Transferencia Financiera Autorizar una Transferencia Financiera del Pliego 040: Ministerio de Desarrollo e Inclusión Social, Unidad Ejecutora 011: Programa de Alimentación Escolar (PAE), hasta por la suma de S/ 561 703,55 (QUINIENTOS SESENTA Y UN MIL SETECIENTOS TRES Y 55/100 SOLES), por la fuente de financiamiento Recursos Ordinarios, a favor del Pliego 026: Ministerio de Defensa, Unidad Ejecutora 003: Ejército del Perú, para los fines señalados en la parte considerativa de la presente Resolución Ministerial y en el marco de lo dispuesto en el artículo 68 de la Ley Nº 32513, Ley de Presupuesto del Sector Público para el Año Fiscal 2026. Artículo 2.-…",
+   "montos": [
+    "S/ 20 000 000.00",
+    "S/ 561 703,55"
+   ],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/EX/2582483-1",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2582483-1",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/EX/2582483-1/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261211.docx"
+  },
+  {
    "id": "2582222-1",
    "fecha": "2026-12-09",
    "entidad": "ORGANISMO SUPERVISOR DE INVERSIÓN PRIVADA EN TELECOMUNICACIONES",
@@ -7657,15 +7679,15 @@
   "2026-12-09": 23,
   "2026-12-10": 7
  },
- "actualizado": "2026-12-10T08:09:02-05:00",
+ "actualizado": "2026-12-11T00:53:27-05:00",
  "categorias": [
   "ATU y transporte urbano",
   "Normatividad presupuestal",
   "Inversiones"
  ],
  "ultimo_resumen": {
-  "fecha": "2026-12-10",
-  "archivo": "resumenes/Normas_ElPeruano_20261210.docx",
-  "normas_de_interes": 0
+  "fecha": "2026-12-11",
+  "archivo": "resumenes/Normas_ElPeruano_20261211.docx",
+  "normas_de_interes": 1
  }
 }
