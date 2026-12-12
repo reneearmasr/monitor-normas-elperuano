@@ -1,6 +1,47 @@
 {
  "normas": [
   {
+   "id": "2582879-1",
+   "fecha": "2026-12-11",
+   "entidad": "VIVIENDA, CONSTRUCCIÓN Y SANEAMIENTO",
+   "titulo": "RESOLUCIÓN MINISTERIAL N° 449-2026-VIVIENDA",
+   "sumilla": "Autorizan Transferencia Financiera a favor del Fondo MIVIVIENDA S.A.",
+   "categorias": [
+    "Normatividad presupuestal"
+   ],
+   "extraordinaria": true,
+   "digital": false,
+   "dispone": "Artículo 1.- Transferencia Financiera a favor del Fondo MIVIVIENDA S.A. Autorizar la Transferencia Financiera del Pliego 037: Ministerio de Vivienda, Construcción y Saneamiento, Unidad Ejecutora 001: Ministerio de Vivienda, Construcción y Saneamiento - Administración General, hasta por la suma de S/ 20 000 000,00 (VEINTE MILLONES Y 00/100 SOLES), a favor del Fondo MIVIVIENDA S.A., destinada a la ejecución del Bono de Arrendamiento de Vivienda para Emergencias. Artículo 2.- Financiamiento La Transferencia Financiera autorizada por la presente Resolución Ministerial se atenderá con cargo al presupuesto aprobado en el presente Año Fiscal del Pliego 037: Ministerio de Vivienda, Construcción y…",
+   "montos": [
+    "S/ 3 930 661 286,00",
+    "S/ 20 000 000,00"
+   ],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/EX/2582879-1",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2582879-1",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/EX/2582879-1/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261212.docx"
+  },
+  {
+   "id": "2583128-1",
+   "fecha": "2026-12-11",
+   "entidad": "ENERGÍA Y MINAS",
+   "titulo": "RESOLUCIÓN MINISTERIAL N° 000528-2026-DM/MINEM",
+   "sumilla": "Aprueban de manera excepcional la incorporación del proyecto de inversión Mejoramiento de los servicios de información en Instituto Geológico Minero y Metalúrgico Distrito de San Borja de la Provincia de Lima del Departamento de Lima y la modificación de la programación de las inversiones del programa Mejoramiento de la Competitividad y de la Sostenibilidad de las Inversiones Mineras (MECOSIM) en el PMI del Sector Energía y Minas",
+   "categorias": [
+    "Inversiones"
+   ],
+   "extraordinaria": true,
+   "digital": false,
+   "dispone": "Artículo 1.- Aprobar, de manera excepcional: i) la incorporación del proyecto de inversión “Mejoramiento de los servicios de información en Instituto Geológico, Minero y Metalúrgico Distrito de San Borja de la Provincia de Lima del Departamento de Lima”, con código de Idea N° 561292; y ii) la modificación de la programación de las inversiones del programa “Mejoramiento de la Competitividad y de la Sostenibilidad de las Inversiones Mineras” (MECOSIM), con CUI N° 2704583, en el PMI del Sector Energía y Minas, conforme se muestra en el Anexo que forma parte integrante de la presente Resolución Ministerial. Artículo 2.- Remitir copia de la presente Resolución Ministerial a la Oficina General de…",
+   "montos": [],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/EX/2583128-1",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2583128-1",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/EX/2583128-1/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261212.docx"
+  },
+  {
    "id": "2582483-1",
    "fecha": "2026-12-10",
    "entidad": "DESARROLLO E INCLUSIÓN SOCIAL",
@@ -7677,17 +7718,18 @@
   "2026-12-07": 14,
   "2026-12-08": 58,
   "2026-12-09": 23,
-  "2026-12-10": 7
+  "2026-12-10": 7,
+  "2026-12-11": 6
  },
- "actualizado": "2026-12-11T00:53:27-05:00",
+ "actualizado": "2026-12-12T00:53:35-05:00",
  "categorias": [
   "ATU y transporte urbano",
   "Normatividad presupuestal",
   "Inversiones"
  ],
  "ultimo_resumen": {
-  "fecha": "2026-12-11",
-  "archivo": "resumenes/Normas_ElPeruano_20261211.docx",
-  "normas_de_interes": 1
+  "fecha": "2026-12-12",
+  "archivo": "resumenes/Normas_ElPeruano_20261212.docx",
+  "normas_de_interes": 2
  }
 }
