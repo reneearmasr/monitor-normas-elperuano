@@ -1,6 +1,28 @@
 {
  "normas": [
   {
+   "id": "2583209-1",
+   "fecha": "2026-12-12",
+   "entidad": "VIVIENDA, CONSTRUCCIÓN Y SANEAMIENTO",
+   "titulo": "RESOLUCIÓN MINISTERIAL N° 450-2026-VIVIENDA",
+   "sumilla": "Autorizan Transferencia Financiera a favor de la empresa Servicio de Agua Potable y Alcantarillado de Lima (SEDAPAL) para financiar la distribución gratuita de agua potable mediante camiones cisterna a la población en el ámbito de su responsabilidad que no cuenta con acceso al servicio de agua potable",
+   "categorias": [
+    "Normatividad presupuestal"
+   ],
+   "extraordinaria": true,
+   "digital": false,
+   "dispone": "Artículo 1.- Transferencia Financiera a favor de la empresa Servicio de Agua Potable y Alcantarillado de Lima Autorizar la Transferencia Financiera del Pliego 037: Ministerio de Vivienda, Construcción y Saneamiento, Unidad Ejecutora 006: Agua Segura para Lima y Callao, hasta por la suma de S/ 4 425 168,00 (CUATRO MILLONES CUATROCIENTOS VEINTICINCO MIL CIENTO SESENTA Y OCHO Y 00/100 SOLES), a favor de la empresa Servicio de Agua Potable y Alcantarillado de Lima (SEDAPAL), para financiar la distribución gratuita de agua potable mediante camiones cisterna a la población en el ámbito de su responsabilidad que no cuentan con acceso al servicio de agua potable, en el marco de lo establecido en la…",
+   "montos": [
+    "S/ 3 930 661 286,00",
+    "S/ 4 425 168,00"
+   ],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/EX/2583209-1",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2583209-1",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/EX/2583209-1/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261213.docx"
+  },
+  {
    "id": "2582879-1",
    "fecha": "2026-12-11",
    "entidad": "VIVIENDA, CONSTRUCCIÓN Y SANEAMIENTO",
@@ -7719,17 +7741,18 @@
   "2026-12-08": 58,
   "2026-12-09": 23,
   "2026-12-10": 7,
-  "2026-12-11": 6
+  "2026-12-11": 6,
+  "2026-12-12": 3
  },
- "actualizado": "2026-12-12T00:53:35-05:00",
+ "actualizado": "2026-12-13T00:08:43-05:00",
  "categorias": [
   "ATU y transporte urbano",
   "Normatividad presupuestal",
   "Inversiones"
  ],
  "ultimo_resumen": {
-  "fecha": "2026-12-12",
-  "archivo": "resumenes/Normas_ElPeruano_20261212.docx",
-  "normas_de_interes": 2
+  "fecha": "2026-12-13",
+  "archivo": "resumenes/Normas_ElPeruano_20261213.docx",
+  "normas_de_interes": 1
  }
 }
