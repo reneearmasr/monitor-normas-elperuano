@@ -1,6 +1,68 @@
 {
  "normas": [
   {
+   "id": "2583222-1",
+   "fecha": "2026-12-14",
+   "entidad": "AUTORIDAD DE TRANSPORTE URBANO PARA LIMA Y CALLAO",
+   "titulo": "RESOLUCIÓN  N° 291-2026-ATU/PE",
+   "sumilla": "Designan Jefa de la Oficina de Administración de la Autoridad de Transporte Urbano para Lima y Callao - ATU",
+   "categorias": [
+    "ATU y transporte urbano"
+   ],
+   "extraordinaria": false,
+   "digital": false,
+   "dispone": "Artículo 1 .- Designar, a partir del día 14 de diciembre de 2026, a la señora TALIA LISSETH RODRÍGUEZ PEÑA en el puesto de Jefa de la Oficina de Administración con Código AIRHSP N° 000008 de la Autoridad de Transporte Urbano para Lima y Callao - ATU. Artículo 2 .- Notificar la presente resolución a la señora TALIA LISSETH RODRÍGUEZ PEÑA y a la Oficina de Gestión de Recursos Humanos, para los fines pertinentes. Artículo 3 .- Disponer la publicación de la presente resolución en el Diario Oficial “El Peruano” y en la sede digital de la Autoridad de Transporte Urbano para Lima y Callao - ATU (https://www.gob.pe/atu). Regístrese, comuníquese y publíquese. DAVID AUGUSTO HERNÁNDEZ SALAZAR…",
+   "montos": [],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2583222-1",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2583222-1",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/NL/2583222-1/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261214.docx"
+  },
+  {
+   "id": "2583223-1",
+   "fecha": "2026-12-14",
+   "entidad": "AUTORIDAD DE TRANSPORTE URBANO PARA LIMA Y CALLAO",
+   "titulo": "RESOLUCIÓN  N° 292-2026-ATU/PE",
+   "sumilla": "Designan Ejecutivo de la Unidad de Abastecimiento de la Oficina de Administración de la Autoridad de Transporte Urbano para Lima y Callao – ATU",
+   "categorias": [
+    "ATU y transporte urbano"
+   ],
+   "extraordinaria": false,
+   "digital": false,
+   "dispone": "Artículo 1 .- Designar, a partir del día 14 de diciembre de 2026, al señor JOSÉ LUIS ALOR ASTETE en el puesto de Ejecutivo de la Unidad de Abastecimiento de la Oficina de Administración con Código AIRHSP N° 003934 de la Autoridad de Transporte Urbano para Lima y Callao - ATU. Artículo 2 .- Notificar la presente resolución al señor JOSÉ LUIS ALOR ASTETE y a la Oficina de Gestión de Recursos Humanos, para los fines pertinentes. Artículo 3 .- Disponer la publicación de la presente resolución en el Diario Oficial “El Peruano” y en la sede digital de la Autoridad de Transporte Urbano para Lima y Callao - ATU (https://www.gob.pe/atu). Regístrese, comuníquese y publíquese. DAVID AUGUSTO HERNÁNDEZ…",
+   "montos": [],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2583223-1",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2583223-1",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/NL/2583223-1/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261214.docx"
+  },
+  {
+   "id": "2583225-1",
+   "fecha": "2026-12-13",
+   "entidad": "PRODUCE",
+   "titulo": "RESOLUCIÓN MINISTERIAL N° 00439-2026-PRODUCE",
+   "sumilla": "Autorizan transferencias financieras a favor del Núcleo Ejecutor de Compras del Sector Productivo de Textil-Confecciones Núcleo Ejecutor de Compras del Sector Productivo de Cuero y Calzado y del Núcleo Ejecutor de Compras del Sector Productivo de Muebles bienes de madera bienes de materias primas no maderables y/o bienes de plástico",
+   "categorias": [
+    "Normatividad presupuestal"
+   ],
+   "extraordinaria": true,
+   "digital": false,
+   "dispone": "Artículo 1.- Autorización de Transferencia Financiera a favor del Núcleo Ejecutor de Compras del Sector Productivo de Textil-Confecciones Autorizar una transferencia financiera a favor del NEC del Sector Productivo de Textil-Confecciones, hasta por la suma de S/ 323 439 377,00 (TRESCIENTOS VEINTITRÉS MILLONES CUATROCIENTOS TREINTA Y NUEVE MIL TRESCIENTOS SETENTA Y SIETE Y 00/100 SOLES), destinada a financiar la adquisición de bienes manufacturados especializados requeridos por el Ministerio de Educación, así como los gastos asociados a la gestión administrativa (que incluye los gastos administrativos y operativos) del referido NEC, en el marco de lo establecido en el artículo 11 del Decreto…",
+   "montos": [
+    "S/ 8 228 414 502,00",
+    "S/ 505 926 525,00",
+    "S/ 323 439 377,00",
+    "S/ 146 955 434,00"
+   ],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/EX/2583225-1",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2583225-1",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/EX/2583225-1/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261214.docx"
+  },
+  {
    "id": "2583209-1",
    "fecha": "2026-12-12",
    "entidad": "VIVIENDA, CONSTRUCCIÓN Y SANEAMIENTO",
@@ -7742,17 +7804,19 @@
   "2026-12-09": 23,
   "2026-12-10": 7,
   "2026-12-11": 6,
-  "2026-12-12": 3
+  "2026-12-12": 3,
+  "2026-12-13": 6,
+  "2026-12-14": 27
  },
- "actualizado": "2026-12-13T00:08:43-05:00",
+ "actualizado": "2026-12-14T08:08:58-05:00",
  "categorias": [
   "ATU y transporte urbano",
   "Normatividad presupuestal",
   "Inversiones"
  ],
  "ultimo_resumen": {
-  "fecha": "2026-12-13",
-  "archivo": "resumenes/Normas_ElPeruano_20261213.docx",
-  "normas_de_interes": 1
+  "fecha": "2026-12-14",
+  "archivo": "resumenes/Normas_ElPeruano_20261214.docx",
+  "normas_de_interes": 3
  }
 }
