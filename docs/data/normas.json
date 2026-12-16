@@ -66,6 +66,30 @@
    "resumen": "resumenes/Normas_ElPeruano_20261215.docx"
   },
   {
+   "id": "2584109-1",
+   "fecha": "2026-12-15",
+   "entidad": "DESARROLLO E INCLUSIÓN SOCIAL",
+   "titulo": "RESOLUCIÓN MINISTERIAL N° D000310-2026-MIDIS",
+   "sumilla": "Autorizan Transferencia Financiera a favor del Programa Mundial de Alimentos de las Naciones Unidas",
+   "categorias": [
+    "Normatividad presupuestal"
+   ],
+   "extraordinaria": true,
+   "digital": false,
+   "dispone": "Artículo 1.- Autorización de Transferencia Financiera Autorizar una Transferencia Financiera del Pliego 040: Ministerio de Desarrollo e Inclusión Social, Unidad Ejecutora 001: Sede Central – MIDIS, hasta por la suma de S/ 15 000 000,00 (QUINCE MILLONES Y 00/100 SOLES), por la fuente de financiamiento Recursos Ordinarios, a favor del Programa Mundial de Alimentos de las Naciones Unidas, para los fines señalados en la parte considerativa de la presente Resolución Ministerial. Artículo 2.- Financiamiento La Transferencia Financiera autorizada por el artículo 1 de la presente Resolución Ministerial se atiende con cargo al presupuesto institucional del Pliego 040: Ministerio de Desarrollo e…",
+   "montos": [
+    "S/ 15 000 000,00",
+    "S/ 303 522 850,00",
+    "S/ 12 779 223,00",
+    "S/ 2 220 777,00"
+   ],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/EX/2584109-1",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2584109-1",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/EX/2584109-1/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261216.docx"
+  },
+  {
    "id": "2583688-1",
    "fecha": "2026-12-15",
    "entidad": "DECRETOS LEGISLATIVOS",
@@ -7912,15 +7936,15 @@
   "2026-12-14": 27,
   "2026-12-15": 38
  },
- "actualizado": "2026-12-15T03:08:25-05:00",
+ "actualizado": "2026-12-16T00:12:57-05:00",
  "categorias": [
   "ATU y transporte urbano",
   "Normatividad presupuestal",
   "Inversiones"
  ],
  "ultimo_resumen": {
-  "fecha": "2026-12-15",
-  "archivo": "resumenes/Normas_ElPeruano_20261215.docx",
-  "normas_de_interes": 5
+  "fecha": "2026-12-16",
+  "archivo": "resumenes/Normas_ElPeruano_20261216.docx",
+  "normas_de_interes": 1
  }
 }
