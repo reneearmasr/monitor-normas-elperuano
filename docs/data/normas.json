@@ -1,6 +1,30 @@
 {
  "normas": [
   {
+   "id": "2580727-1",
+   "fecha": "2026-12-19",
+   "entidad": "INSTITUCIONES EDUCATIVAS",
+   "titulo": "RESOLUCIÓN  N° 237-2026-UNIA-R",
+   "sumilla": "Aprueban reducción del Presupuesto Institucional de la Universidad Nacional Intercultural de la Amazonía para el Año Fiscal 2026",
+   "categorias": [
+    "Normatividad presupuestal"
+   ],
+   "extraordinaria": false,
+   "digital": false,
+   "dispone": "Artículo Primero.- APROBAR la reducción del Presupuesto Institucional del Pliego 542: Universidad Nacional Intercultural de la Amazonía, para el Año Fiscal 2026, mediante la Nota de Modificación Presupuestaria Nº 0816, Tipo 007 - Reducciones de Marco, por S/ 3,942,871.00 (TRES MILLONES NOVECIENTOS CUARENTA Y DOS MIL OCHOCIENTOS SETENTA Y UNO Y 00/100 SOLES), en la fuente de financiamiento 5 - Recursos Determinados, rubro 18 - Canon y Sobrecanon, Regalías, Renta de Aduanas y Participaciones, de acuerdo con el siguiente detalle: INGRESOS (en soles) Clasificador Concepto Reducción S/ 1.4.1.4.1.2 Sobrecanon petrolero 500,000 1.4.1.4.2.2 Regalías FOCAM 2,450,340 1.9.1.1.1.1 Saldos de balance…",
+   "montos": [
+    "S/ 8,974,395.00",
+    "S/ 4,036,410.11",
+    "S/2,950,340.00",
+    "S/ 992,531.00"
+   ],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2580727-1",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2580727-1",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/NL/2580727-1/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261219.docx"
+  },
+  {
    "id": "2584191-1",
    "fecha": "2026-12-18",
    "entidad": "ORGANISMO SUPERVISOR DE INVERSIÓN PRIVADA EN TELECOMUNICACIONES",
@@ -19,6 +43,29 @@
    "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2584191-1",
    "url_pdf": "https://busquedas.elperuano.pe/dispositivo/NL/2584191-1/pdf",
    "resumen": "resumenes/Normas_ElPeruano_20261218.docx"
+  },
+  {
+   "id": "2585163-1",
+   "fecha": "2026-12-18",
+   "entidad": "ENERGÍA Y MINAS",
+   "titulo": "RESOLUCIÓN MINISTERIAL N° 000540-2026/MINEM-DM",
+   "sumilla": "Autorizan transferencia financiera a favor de PETROPERÚ S.A. para financiar su Plan de Desvinculación Voluntaria en el marco del D.U. N° 010-2025 durante el Año Fiscal 2026",
+   "categorias": [
+    "Normatividad presupuestal"
+   ],
+   "extraordinaria": true,
+   "digital": false,
+   "dispone": "Artículo 1 .- Autorizar la transferencia financiera del Pliego 016: Ministerio de Energía y Minas - Unidad Ejecutora N° 001: Ministerio de Energía y Minas - Central, a favor de PETROPERÚ S.A., durante el Año Fiscal 2026, por la suma de S/ 240 000 000,00 (Doscientos Cuarenta Millones y 00/100 Soles), con la finalidad de financiar su Plan de Desvinculación Voluntaria, en el marco de las medidas previstas en la Cuarta Disposición Complementaria Transitoria del Decreto de Urgencia N° 010-2025. La transferencia financiera constituye, de manera excepcional, un aporte de capital a favor de PETROPERÚ S.A., correspondiendo a dicha empresa emitir las acciones respectivas a nombre del Estado peruano,…",
+   "montos": [
+    "S/ 669 774 898,00",
+    "S/ 240 000 000,00",
+    "S/ 120 000 000,00"
+   ],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/EX/2585163-1",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2585163-1",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/EX/2585163-1/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261219.docx"
   },
   {
    "id": "2585002-3",
@@ -8292,17 +8339,18 @@
   "2026-12-15": 38,
   "2026-12-16": 40,
   "2026-12-17": 63,
-  "2026-12-18": 64
+  "2026-12-18": 64,
+  "2026-12-19": 81
  },
- "actualizado": "2026-12-18T08:09:10-05:00",
+ "actualizado": "2026-12-19T08:09:09-05:00",
  "categorias": [
   "ATU y transporte urbano",
   "Normatividad presupuestal",
   "Inversiones"
  ],
  "ultimo_resumen": {
-  "fecha": "2026-12-18",
-  "archivo": "resumenes/Normas_ElPeruano_20261218.docx",
-  "normas_de_interes": 4
+  "fecha": "2026-12-19",
+  "archivo": "resumenes/Normas_ElPeruano_20261219.docx",
+  "normas_de_interes": 2
  }
 }
