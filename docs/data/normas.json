@@ -1,6 +1,51 @@
 {
  "normas": [
   {
+   "id": "2585298-1",
+   "fecha": "2026-12-20",
+   "entidad": "OFICINA NACIONAL DE PROCESOS ELECTORALES",
+   "titulo": "RESOLUCIÓN JEFATURAL  N° 000189-2026-JN/ONPE",
+   "sumilla": "Aprueban transferencia financiera y el otorgamiento mensual de subvención del financiamiento público directo del ejercicio anual 2027 a favor de las organizaciones políticas beneficiarias como resultado de las Elecciones Generales 2026",
+   "categorias": [
+    "Normatividad presupuestal"
+   ],
+   "extraordinaria": false,
+   "digital": false,
+   "dispone": "Artículo Primero .- APROBAR la transferencia financiera y el otorgamiento mensual de la subvención del financiamiento público directo del ejercicio anual 2027, periodo comprendido del 1 de enero al 31 de diciembre de 2027, a favor de las organizaciones políticas beneficiarias como resultado de las Elecciones Generales 2026, en el marco de lo dispuesto en el artículo 29 de la Ley N° 28094, Ley de Organizaciones Políticas y sus modificatorias, y la Novena Disposición Complementaria Final de la Ley N° 32750, Ley que aprueba el Presupuesto del Sector Público para el Año Fiscal 2027, de acuerdo con lo detallado en el Anexo I que forma parte integrante de la presente Resolución Jefatural.…",
+   "montos": [
+    "S/ 222,119,117.00",
+    "S/ 9,075,079.47",
+    "S/ 756,256.62",
+    "S/ 7,694,753.22"
+   ],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2585298-1",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2585298-1",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/NL/2585298-1/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261220.docx"
+  },
+  {
+   "id": "2585411-1",
+   "fecha": "2026-12-20",
+   "entidad": "ECONOMÍA Y FINANZAS",
+   "titulo": "DECRETO SUPREMO  N° 298-2026-EF",
+   "sumilla": "Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Reserva de Contingencia",
+   "categorias": [
+    "Normatividad presupuestal"
+   ],
+   "extraordinaria": false,
+   "digital": false,
+   "dispone": "Artículo 1.- Transferencia de Partidas a favor de la Reserva de Contingencia 1.1 Se autoriza una Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026, hasta por la suma de S/ 203 392 850,00 (DOSCIENTOS TRES MILLONES TRESCIENTOS NOVENTA Y DOS MIL OCHOCIENTOS CINCUENTA Y 00/100 SOLES), por la fuente de financiamiento Recursos Ordinarios, a favor de la Reserva de Contingencia del Ministerio de Economía y Finanzas, con cargo a los recursos del presupuesto institucional de diversos pliegos del Gobierno Nacional, gobiernos regionales y de la Municipalidad Distrital de Inkawasi, en el marco de la Décima Cuarta Disposición Complementaria Final de la Ley Nº 32513,…",
+   "montos": [
+    "S/ 203 392 850,00"
+   ],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2585411-1",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2585411-1",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/NL/2585411-1/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261220.docx"
+  },
+  {
    "id": "2580727-1",
    "fecha": "2026-12-19",
    "entidad": "INSTITUCIONES EDUCATIVAS",
@@ -8340,17 +8385,18 @@
   "2026-12-16": 40,
   "2026-12-17": 63,
   "2026-12-18": 64,
-  "2026-12-19": 81
+  "2026-12-19": 81,
+  "2026-12-20": 30
  },
- "actualizado": "2026-12-19T08:09:09-05:00",
+ "actualizado": "2026-12-20T08:08:55-05:00",
  "categorias": [
   "ATU y transporte urbano",
   "Normatividad presupuestal",
   "Inversiones"
  ],
  "ultimo_resumen": {
-  "fecha": "2026-12-19",
-  "archivo": "resumenes/Normas_ElPeruano_20261219.docx",
+  "fecha": "2026-12-20",
+  "archivo": "resumenes/Normas_ElPeruano_20261220.docx",
   "normas_de_interes": 2
  }
 }
