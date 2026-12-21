@@ -1,6 +1,25 @@
 {
  "normas": [
   {
+   "id": "2585369-1",
+   "fecha": "2026-12-21",
+   "entidad": "AUTORIDAD DE TRANSPORTE URBANO PARA LIMA Y CALLAO",
+   "titulo": "RESOLUCIÓN  N° D-0000019-2026-ATU/DIR",
+   "sumilla": "Aprueban las Dimensiones del largo y ancho de la identificación externa de las unidades vehiculares destinadas a la prestación del Servicio Público de Transporte Especial en las modalidades de turístico y de trabajadores",
+   "categorias": [
+    "ATU y transporte urbano"
+   ],
+   "extraordinaria": false,
+   "digital": false,
+   "dispone": "Artículo 1.- Aprobar las “Dimensiones del largo y ancho de la identificación externa de las unidades vehiculares destinadas a la prestación del Servicio Público de Transporte Especial en las modalidades de turístico y de trabajadores”, las cuales forman parte integrante de la presente Resolución, como Anexo, en virtud de lo establecido en el Reglamento que regula la prestación del Servicio Público de Transporte Especial en las modalidades de Turístico, de Trabajadores y de Estudiantes en Lima y Callao Artículo 2.- La presente Resolución Directoral entra en vigencia a partir del 1 de febrero de 2027. Artículo 3.- Disponer la publicación de la presente Resolución Directoral en el Diario…",
+   "montos": [],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2585369-1",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2585369-1",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/NL/2585369-1/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261221.docx"
+  },
+  {
    "id": "2585298-1",
    "fecha": "2026-12-20",
    "entidad": "OFICINA NACIONAL DE PROCESOS ELECTORALES",
@@ -8386,17 +8405,18 @@
   "2026-12-17": 63,
   "2026-12-18": 64,
   "2026-12-19": 81,
-  "2026-12-20": 30
+  "2026-12-20": 30,
+  "2026-12-21": 13
  },
- "actualizado": "2026-12-20T08:08:55-05:00",
+ "actualizado": "2026-12-21T08:08:53-05:00",
  "categorias": [
   "ATU y transporte urbano",
   "Normatividad presupuestal",
   "Inversiones"
  ],
  "ultimo_resumen": {
-  "fecha": "2026-12-20",
-  "archivo": "resumenes/Normas_ElPeruano_20261220.docx",
-  "normas_de_interes": 2
+  "fecha": "2026-12-21",
+  "archivo": "resumenes/Normas_ElPeruano_20261221.docx",
+  "normas_de_interes": 1
  }
 }
