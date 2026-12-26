@@ -1,6 +1,48 @@
 {
  "normas": [
   {
+   "id": "2586785-1",
+   "fecha": "2026-12-26",
+   "entidad": "ORGANISMO SUPERVISOR DE INVERSIÓN PRIVADA EN TELECOMUNICACIONES",
+   "titulo": "RESOLUCIÓN  N° 000094-2026-PE/OSIPTEL",
+   "sumilla": "Delimitan ámbitos geográficos para la aplicación de las medidas extraordinarias y temporales aprobadas mediante Resolución N° 133-2026-CD/OSIPTEL",
+   "categorias": [
+    "Inversiones"
+   ],
+   "extraordinaria": false,
+   "digital": false,
+   "dispone": "Artículo 1.- Delimitación de los ámbitos geográficos Delimitar los siguientes ámbitos geográficos para la aplicación de las medidas extraordinarias y temporales aprobadas mediante Resolución N° 133-2026-CD/OSIPTEL: N° DEPARTAMENTO PROVINCIA DISTRITO 1 AMAZONAS BAGUA IMAZA 2 AMAZONAS CONDORCANQUI NIEVA 3 AMAZONAS CONDORCANQUI RIO SANTIAGO 4 AMAZONAS LUYA CAMPORREDONDO 5 AMAZONAS LUYA PROVIDENCIA 6 AMAZONAS RODRÍGUEZ DE MENDOZA MARISCAL BENAVIDES 7 AMAZONAS RODRIGUEZ DE MENDOZA VISTA ALEGRE 8 AMAZONAS UTCUBAMBA BAGUA GRANDE 9 AMAZONAS UTCUBAMBA LONYA GRANDE 10 AMAZONAS UTCUBAMBA YAMON 11 ANCASH HUARAZ COCHABAMBA 12 ANCASH HUARAZ COLCABAMBA 13 ANCASH HUARAZ INDEPENDENCIA 14 ANCASH HUARAZ…",
+   "montos": [],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2586785-1",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2586785-1",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/NL/2586785-1/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261226.docx"
+  },
+  {
+   "id": "2587007-1",
+   "fecha": "2026-12-26",
+   "entidad": "DESARROLLO AGRARIO Y RIEGO",
+   "titulo": "RESOLUCIÓN  N° D000277-2026-MIDAGRI-SERFOR-DE",
+   "sumilla": "Aprueban otorgamiento de subvenciones a favor de dos (02) Entidades Ejecutoras que vienen ejecutando sus respectivos Planes de Negocio Forestal (para el hito 2) derivados del Concurso 2025 del Programa de Incentivos Forestales del Proyecto de Inversión Mejoramiento del Fomento de las Plantaciones Forestales Comerciales para el Desarrollo Productivo Forestal en 7 Departamentos",
+   "categorias": [
+    "Inversiones"
+   ],
+   "extraordinaria": false,
+   "digital": false,
+   "dispone": "Artículo 1.- Aprobar el otorgamiento de subvenciones Aprobar el otorgamiento de subvenciones hasta por la suma de S/ 660,747.83 (Seiscientos sesenta mil setecientos cuarenta y siete con 83/100 soles), a favor de las dos (02) Entidades Ejecutoras que vienen ejecutando sus respectivos Planes de Negocio Forestal (para el hito 2), derivados del Concurso 2025 del Programa de Incentivos Forestales del Proyecto de Inversión “Mejoramiento del Fomento de las Plantaciones Forestales Comerciales para el Desarrollo Productivo Forestal en 7 Departamentos”, con Código Único de Inversión 2454392, del Programa Fomento y Gestión Sostenible de la Producción Forestal en el Perú, conforme se detalla en el…",
+   "montos": [
+    "S/ 133’291,570.00",
+    "S/ 133,312,017.00",
+    "S/ 660,747.83"
+   ],
+   "menciones_atu": [],
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2587007-1",
+   "url_texto": "https://busquedas.elperuano.pe/api/visor_html/2587007-1",
+   "url_pdf": "https://busquedas.elperuano.pe/dispositivo/NL/2587007-1/pdf",
+   "resumen": "resumenes/Normas_ElPeruano_20261226.docx"
+  },
+  {
    "id": "2586776-1",
    "fecha": "2026-12-25",
    "entidad": "PRODUCE",
@@ -9120,17 +9162,18 @@
   "2026-12-22": 60,
   "2026-12-23": 69,
   "2026-12-24": 120,
-  "2026-12-25": 75
+  "2026-12-25": 75,
+  "2026-12-26": 19
  },
- "actualizado": "2026-12-25T08:09:20-05:00",
+ "actualizado": "2026-12-26T08:09:04-05:00",
  "categorias": [
   "ATU y transporte urbano",
   "Normatividad presupuestal",
   "Inversiones"
  ],
  "ultimo_resumen": {
-  "fecha": "2026-12-25",
-  "archivo": "resumenes/Normas_ElPeruano_20261225.docx",
-  "normas_de_interes": 8
+  "fecha": "2026-12-26",
+  "archivo": "resumenes/Normas_ElPeruano_20261226.docx",
+  "normas_de_interes": 2
  }
 }
