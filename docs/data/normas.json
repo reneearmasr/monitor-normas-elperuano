@@ -9164,17 +9164,18 @@
   "2026-12-24": 120,
   "2026-12-25": 75,
   "2026-12-26": 19,
-  "2026-12-27": 4
+  "2026-12-27": 4,
+  "2026-12-28": 20
  },
- "actualizado": "2026-12-27T08:09:18-05:00",
+ "actualizado": "2026-12-28T08:09:03-05:00",
  "categorias": [
   "ATU y transporte urbano",
   "Normatividad presupuestal",
   "Inversiones"
  ],
  "ultimo_resumen": {
-  "fecha": "2026-12-27",
-  "archivo": "resumenes/Normas_ElPeruano_20261227.docx",
+  "fecha": "2026-12-28",
+  "archivo": "resumenes/Normas_ElPeruano_20261228.docx",
   "normas_de_interes": 0
  }
 }
